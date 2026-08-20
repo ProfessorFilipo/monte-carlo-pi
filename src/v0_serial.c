@@ -16,7 +16,7 @@
 
 /* Ajuste este valor ANTES da aula para que a versao serial leve
  * entre 5 e 10 segundos na maquina que sera usada na projecao. */
-#define TOTAL_POINTS 200000000L
+#define TOTAL_POINTS 400000000L
 
 /* Mede tempo de parede (wall clock), nao apenas tempo de CPU do
  * processo - importante para comparar de forma justa com as

@@ -20,7 +20,7 @@
 #include <unistd.h>
 #include <sys/wait.h>
 
-#define TOTAL_POINTS 200000000L
+#define TOTAL_POINTS 400000000L
 #define NUM_PROCESSES 4
 
 double now_seconds(void) {

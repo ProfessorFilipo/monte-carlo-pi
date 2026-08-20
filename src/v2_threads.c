@@ -19,7 +19,7 @@
 #include <time.h>
 #include <pthread.h>
 
-#define TOTAL_POINTS 200000000L
+#define TOTAL_POINTS 400000000L
 #define NUM_THREADS 4
 
 long results[NUM_THREADS];
